@@ -3,6 +3,11 @@ import Head from 'next/head'
 import { useRouter } from 'next/router'
 import axios from 'axios'
 import { toast } from 'react-toastify'
+import type { GetServerSideProps } from 'next'
+
+export const getServerSideProps: GetServerSideProps = async () => {
+  return { props: {} }
+}
 
 export default function AdminLogin() {
   const [email, setEmail] = useState('')

@@ -7,6 +7,11 @@ import ProjectsManager from '@/components/admin/ProjectsManager'
 import ClientsManager from '@/components/admin/ClientsManager'
 import TestimonialsManager from '@/components/admin/TestimonialsManager'
 import ContactMessages from '@/components/admin/ContactMessages'
+import type { GetServerSideProps } from 'next'
+
+export const getServerSideProps: GetServerSideProps = async () => {
+  return { props: {} }
+}
 
 export default function AdminDashboard() {
   const [activeTab, setActiveTab] = useState('services')
