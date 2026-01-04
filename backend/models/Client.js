@@ -1,0 +1,24 @@
+const mongoose = require('mongoose');
+
+const clientSchema = new mongoose.Schema({
+  name: {
+    type: String,
+    required: true,
+    trim: true,
+  },
+  logo: {
+    type: String,
+    required: true,
+  },
+  industry: {
+    type: String,
+    required: true,
+    trim: true,
+  },
+  createdAt: {
+    type: Date,
+    default: Date.now,
+  },
+});
+
+module.exports = mongoose.model('Client', clientSchema);

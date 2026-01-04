@@ -1,0 +1,34 @@
+{
+  "name": "rudra-innovation-workspace",
+  "version": "1.0.0",
+  "description": "Rudra Innovation & Media Tech Ventures - Full Stack MERN Website",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && npm run seed",
+    "build": "cd frontend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "setup": "npm run install:all && npm run seed"
+  },
+  "keywords": [
+    "rudra-innovation",
+    "mern",
+    "nextjs",
+    "mongodb",
+    "express",
+    "react"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rudra-innovation/website"
+  },
+  "author": "Rudra Innovation & Media Tech Ventures Pvt. Ltd.",
+  "license": "PROPRIETARY",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
